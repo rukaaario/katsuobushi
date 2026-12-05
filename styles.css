@@ -1,0 +1,57 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: sans-serif;
+  background-color: #f8f7f2;
+  color: #333;
+}
+
+.namagiri {
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 80px 10%;
+}
+
+.namagiri-inner {
+  width: 100%;
+  max-width: 1100px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 60px;
+}
+
+.namagiri-text {
+  width: 35%;
+}
+
+.section-number {
+  font-size: 12px;
+  letter-spacing: 2px;
+}
+
+.namagiri-text h1 {
+  font-size: 40px;
+  margin: 20px 0;
+}
+
+.namagiri-description {
+  font-size: 16px;
+  line-height: 2;
+}
+
+.namagiri-animation {
+  width: 60%;
+}
+
+#namagiri-lottie {
+  width: 100%;
+}
