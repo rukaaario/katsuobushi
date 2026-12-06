@@ -5,36 +5,203 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>かつお節はどのように作られる？</title>
-
-  <link rel="stylesheet" href="styles.css">
-
-  <!-- Lottie -->
+  <link rel="stylesheet" href="./styles.css">
   <script src="https://cdnjs.cloudflare.com/ajax/libs/bodymovin/5.12.2/lottie.min.js"></script>
 </head>
 
 <body>
 
-  <section class="namagiri">
-    <div class="namagiri-inner">
+  
 
-      <div class="namagiri-text">
-        <p class="section-number">01 / PROCESS</p>
-        <h1>生切り</h1>
-        <p class="namagiri-description">
-          まずは、かつおの頭と内臓を取り除き、
-          身を洗います。
-          その後、三枚におろして背節と腹節に分けます。
-        </p>
+<!-- OPENING -->
+<section class="opening">
+
+  <div class="opening-noren"></div>
+
+  <div class="opening-inner">
+    <div class="opening-logo">
+      <img src="./img/logo.png" alt="かつお節ができるまで">
+    </div>
+  </div>
+
+</section>
+
+
+  <main>
+
+    <!-- 01 生切り -->
+    <section class="process scroll-animation-process namagiri">
+      <div class="process-inner">
+        <div class="process-text reveal">
+          <p class="section-number">01 / 手順</p>
+          <h2>生切り</h2>
+          <p class="process-subtitle">カツオを切り分ける</p>
+          <p class="process-description">
+            カツオの頭を落とし、内臓を取り除き、水洗いをしたあと3枚におろします。そして、血合い部分を境に背中側と腹側に切り分けます。1尾のカツオから4本（背節2本、腹節2本）のかつお節が作られます。
+          </p>
+        </div>
+        <div class="process-animation reveal">
+          <div id="namagiri-lottie"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 02 籠立て -->
+    <section class="process scroll-animation-process kagotate reverse">
+      <div class="process-inner">
+        <div class="process-text reveal">
+          <p class="section-number">02 / 手順</p>
+          <h2>籠立て</h2>
+          <p class="process-subtitle">煮る前の準備</p>
+          <p class="process-description">
+            生切りしたカツオは、煮籠という金属製の籠に1本ずつ丁寧に並べていきます。ここでカツオがねじれていたり曲がっていたりすると、身が崩れたり形が悪くなってしまいます。そのため、隙間なく並べていきます。
+          </p>
+        </div>
+        <div class="process-animation reveal">
+          <div id="kagotate-lottie"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 03 煮熟 -->
+    <section class="process scroll-animation-process nijuku">
+      <div class="process-inner">
+        <div class="process-text reveal">
+          <p class="section-number">03 / 手順</p>
+          <h2>煮熟</h2>
+          <p class="process-subtitle">じっくりと煮る</p>
+          <p class="process-description">
+            籠立てを終えた煮籠は8〜10枚重ねて、95度以上のお湯で1〜2時間ほど煮ます。煮る時間や温度はカツオの大きさや鮮度によって異なります。長時間じっくりと煮ることで、肉がよくしまって生臭みのない、上質なかつお節ができあがります。
+          </p>
+          <div class="process-data">
+            <div>
+              <span>温度</span>
+              <strong>95℃以上</strong>
+            </div>
+            <div>
+              <span>時間</span>
+              <strong>1〜2時間</strong>
+            </div>
+          </div>
+        </div>
+        <div class="process-animation reveal">
+          <div id="shajuku-lottie"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 04 骨抜き -->
+    <section class="process honenuki">
+      <div class="honenuki-inner">
+        <div class="process-text reveal">
+          <p class="section-number">04 / 手順</p>
+          <h2>骨抜き</h2>
+          <p class="process-subtitle">一本ずつ丁寧に</p>
+          <p class="process-description">
+            身を傷つけないよう1本ずつ手作業で骨を抜きます。煮られたカツオは、身がふっくらしていて崩れやすくなっています。この崩れやすさを利用して、身を割りながら骨を取り除いていきます。骨が残っていると、乾燥したときに身と骨の収縮率が異なるため、かつお節が曲がってしまい削りにくくなります。
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 05 焙乾 -->
+    <section class="process baikan">
+      <div class="process-inner">
+        <div class="process-text reveal">
+          <p class="section-number">05 / 手順</p>
+          <h2>焙乾</h2>
+          <p class="process-subtitle">煙で燻して乾燥させる</p>
+          <p class="process-description">
+            熱で水分を飛ばしながら、煙をあて燻製にしていきます。かつお節づくりではこの作業を何回も繰り返し行います。薪にはコナラ・クヌギなどが一般的に使われます。
+          </p>
+        </div>
+        <div class="process-image reveal">
+          <img src="./img/焙乾.png" alt="焙乾の工程">
+        </div>
+      </div>
+    </section>
+
+ 
+<!-- 06・07 削り / カビ付け -->
+<section class="process scroll-process kezuri-kabitsuke">
+  <div class="scroll-process-inner">
+
+    <!-- アニメーション -->
+    <div class="scroll-visual">
+      <div id="kezuri-lottie"></div>
+    </div>
+
+    <!-- 説明エリア -->
+    <div class="scroll-process-text">
+
+      <!-- 06 削り -->
+      <div class="process-info kezuri-info active">
+        <div class="process-heading">
+          <p class="section-number">06 / 手順</p>
+          <h2>削り</h2>
+          <p class="process-subtitle">表面を整える</p>
+        </div>
+
+        <div class="process-description">
+          <h3>荒節から裸節へ</h3>
+          <p>
+            焙乾で水分を飛ばし、燻製にした荒節ができあがります。
+            その表面を削り、形を整えながら燻煙成分を取り除いていきます。
+            表面を削り上げることで、白っぽい裸節や赤むきと呼ばれる状態になります。
+          </p>
+        </div>
       </div>
 
-      <div class="namagiri-animation">
-        <div id="namagiri-lottie"></div>
+      <!-- 07 カビ付け -->
+      <div class="process-info kabitsuke-info">
+        <div class="process-heading">
+          <p class="section-number">07 / 手順</p>
+          <h2>カビ付け</h2>
+          <p class="process-subtitle">時間をかけて仕上げる</p>
+        </div>
+
+        <div class="process-description">
+          <h3>カビ付けを繰り返す</h3>
+          <p>
+            裸節にカビを噴霧し、温度と湿度が管理された室で貯蔵します。
+            カビが水分を吸収し、脂肪分を分解することで、雑味が少なくなります。
+            カビ付けと天日干しを繰り返し、時間をかけてかつお節を仕上げます。
+          </p>
+
+          <div class="process-data">
+            <div>
+              <span>1回の期間</span>
+              <strong>約20日間</strong>
+            </div>
+            <div>
+              <span>繰り返す回数</span>
+              <strong>3〜5回</strong>
+            </div>
+          </div>
+        </div>
       </div>
 
     </div>
+  </div>
+</section>
+
+
+  </main>
+
+  <!-- ENDING -->
+  <section class="ending">
+    <div class="ending-inner">
+      <div class="ending-text reveal">
+        <h2>かつお節のできあがり。</h2>
+      </div>
+    </div>
   </section>
 
-  <script src="functions.js"></script>
+  <!-- GSAP -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
 
+
+<script src="./functions.js"></script>
 </body>
 </html>

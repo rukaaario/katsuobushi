@@ -1,57 +1,643 @@
-
+body {
+  font-family:
+    "Yu Gothic",
+    "YuGothic",
+    "Meiryo",
+    sans-serif;
+}
 * {
   margin: 0;
   padding: 0;
   box-sizing: border-box;
 }
 
-body {
-  font-family: sans-serif;
-  background-color: #f8f7f2;
-  color: #333;
+html {
+  scroll-behavior: smooth;
 }
 
-.namagiri {
+body {
+  background: #F8F6EF;
+  color: #292720;
+  font-family: sans-serif;
+  overflow-x: hidden;
+}
+
+
+.opening {
+  width: 100%;
+  min-height: 100vh;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: center;
+  padding: 0;
+  background: #F8F6EF;
+}
+
+.opening-inner {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.opening-noren {
+  width: 100%;
+  height: 35px;
+  background: #1D3767;
+}
+.opening-logo {
+  width: 95%;
+  max-width: 1100px;
+  margin-top: 70px;
+}
+.opening-logo img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+
+
+.opening-description {
+  font-size: 14px;
+  line-height: 2.2;
+}
+
+.scroll-guide {
+  margin-top: 65px;
+  font-size: 10px;
+  letter-spacing: 2px;
+  color: #888;
+}
+
+
+/* PROCESS 共通 */
+
+.process {
   width: 100%;
   min-height: 100vh;
   display: flex;
   align-items: center;
-  justify-content: center;
-  padding: 80px 10%;
+  padding: 100px 60px;
 }
 
-.namagiri-inner {
+.process-inner {
   width: 100%;
-  max-width: 1100px;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
+  max-width: 1200px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 0.6fr 1fr;
   gap: 60px;
+  align-items: center;
 }
 
-.namagiri-text {
-  width: 35%;
+.process-text {
+  max-width: 360px;
 }
 
 .section-number {
   font-size: 12px;
   letter-spacing: 2px;
+  margin-bottom: 32px;
+  color: #777;
 }
 
-.namagiri-text h1 {
-  font-size: 40px;
-  margin: 20px 0;
+.process-text h2,
+.scroll-process-text h2 {
+  font-size: 30px;
+  font-weight: 500;
+  margin-bottom: 12px;
+  letter-spacing: 0.08em;
 }
 
-.namagiri-description {
-  font-size: 16px;
-  line-height: 2;
+.process-subtitle {
+  font-size: 12px;
+  color: #888;
+  margin-bottom: 26px;
+  letter-spacing: 0.08em;
 }
 
-.namagiri-animation {
-  width: 60%;
+.process-description {
+  font-size: 14px;
+  line-height: 2.3;
+  text-align: justify;
 }
 
-#namagiri-lottie {
+.process-animation {
   width: 100%;
+  height: 380px;
+}
+
+.process-animation > div {
+  width: 100%;
+  height: 100%;
+}
+
+
+/* 左右反転 */
+
+.process.reverse .process-inner {
+  grid-template-columns: 1fr 0.6fr;
+}
+
+.process.reverse .process-text {
+  grid-column: 2;
+  grid-row: 1;
+}
+
+.process.reverse .process-animation {
+  grid-column: 1;
+  grid-row: 1;
+}
+
+
+/* 背景色 */
+
+.namagiri,
+.nijuku,
+.baikan {
+  background: #F8F6EF;
+}
+
+.kagotate,
+.honenuki,
+.kezuri,
+.kabitsuke {
+  background: #EDE8DB;
+}
+
+
+/* 骨抜き：文字のみ・横幅を広げる */
+
+.honenuki {
+  justify-content: center;
+}
+
+.honenuki-inner {
+  width: 100%;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.honenuki .process-text {
+  width: 100%;
+  max-width: 100%;
+  margin: 0 auto;
+}
+
+.honenuki .process-description {
+  max-width: 1050px;
+  line-height: 2.5;
+}
+
+
+/* 焙乾画像 */
+
+.process-image {
+  width: 100%;
+  height: 380px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.process-image img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+
+/* 数字の情報 */
+
+.process-data {
+  display: flex;
+  gap: 35px;
+  margin-top: 30px;
+}
+
+.process-data div {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.process-data span {
+  font-size: 11px;
+  color: #888;
+}
+
+.process-data strong {
+  font-size: 20px;
+  font-weight: 400;
+  letter-spacing: 0.04em;
+}
+
+
+/* 生切り：スクロール連動 */
+
+.process.namagiri {
+  height: 260vh;
+  min-height: 190vh;
+  padding: 0 60px;
+  display: block;
+}
+
+.namagiri .process-inner {
+  position: sticky;
+  top: 0;
+  min-height: 100vh;
+  max-width: 1400px;
+  grid-template-columns: 0.5fr 1.5fr;
+  gap: 40px;
+}
+
+.namagiri .process-animation {
+  width: 100%;
+  height: min(80vh, 900px);
+}
+
+
+/* 削り・カビ付け：スクロール連動 */
+
+.scroll-process {
+  height: 260vh;
+  min-height: 200vh;
+  padding: 0 60px;
+  display: block;
+}
+
+.scroll-process-inner {
+  position: sticky;
+  top: 0;
+  width: 100%;
+  max-width: 1200px;
+  min-height: 100vh;
+  margin: 0 auto;
+
+  display: grid;
+  grid-template-columns: 1fr 0.6fr;
+  gap: 60px;
+  align-items: center;
+}
+
+/* 左側：アニメーション */
+
+.scroll-visual {
+  width: 100%;
+  height: min(70vh, 650px);
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.scroll-visual > div {
+  width: 100%;
+  height: 100%;
+}
+
+.animation-guide {
+  position: absolute;
+  bottom: 10px;
+  left: 0;
+  font-size: 10px;
+  letter-spacing: 2px;
+  color: #999;
+}
+
+/* 右側：説明文 */
+
+.scroll-process-text {
+  position: relative;
+  min-height: 390px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.process-heading {
+  margin-bottom: 35px;
+}
+
+.process-heading .section-number {
+  margin-bottom: 25px;
+}
+
+/* 説明文の切り替え */
+
+.stage-text {
+  position: absolute;
+  top: 205px;
+  left: 0;
+  width: 100%;
+
+  opacity: 0;
+  transform: translateY(15px);
+  pointer-events: none;
+
+  transition:
+    opacity 0.6s ease,
+    transform 0.6s ease;
+}
+
+.stage-text.active {
+  opacity: 1;
+  transform: translateY(0);
+  pointer-events: auto;
+}
+
+.stage-text > p:first-child {
+  font-size: 11px;
+  letter-spacing: 2px;
+  color: #999;
+  margin-bottom: 15px;
+}
+
+.stage-text h3 {
+  font-size: 21px;
+  font-weight: 400;
+  letter-spacing: 0.08em;
+  margin-bottom: 20px;
+}
+
+.stage-text > p:last-of-type {
+  font-size: 14px;
+  line-height: 2.3;
+  text-align: justify;
+}
+
+.stage-text .process-data {
+  margin-top: 25px;
+}
+
+
+/* ENDING：完成の文字を画面中央に */
+
+.ending {
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 100px 60px;
+  background: #F8F6EF;
+  text-align: center;
+}
+
+.ending-inner {
+  width: 100%;
+  max-width: 1000px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.ending-text {
+  width: 100%;
+  max-width: 800px;
+}
+
+.ending-text .section-number {
+  margin-bottom: 35px;
+}
+
+.ending-text h2 {
+  font-size: clamp(28px, 3.5vw, 42px);
+  font-weight: 500;
+  line-height: 1.8;
+  margin-bottom: 25px;
+  letter-spacing: 0.1em;
+}
+
+.ending-text > p:last-child {
+  font-size: 14px;
+  line-height: 2.2;
+}
+
+
+.reveal {
+  opacity: 0;
+}
+
+
+/* スマホ */
+
+@media (max-width: 700px) {
+
+  .opening,
+  .process,
+  .ending {
+    min-height: 100vh;
+    padding: 60px 25px;
+  }
+
+  .opening-inner,
+  .process-inner,
+  .process.reverse .process-inner,
+  .ending-inner {
+    display: flex;
+    flex-direction: column;
+    gap: 35px;
+    align-items: stretch;
+  }
+
+  .opening-inner,
+  .ending-inner {
+    align-items: center;
+  }
+
+  .opening-text,
+  .process-text,
+  .ending-text {
+    max-width: 100%;
+  }
+
+  .opening-text h1 {
+    font-size: 28px;
+  }
+
+  .opening-description,
+  .ending-text > p:last-child {
+    font-size: 13px;
+  }
+
+  .scroll-guide {
+    margin-top: 45px;
+  }
+
+  .process-animation {
+    height: 300px;
+  }
+
+  .process.reverse .process-text,
+  .process.reverse .process-animation {
+    grid-column: auto;
+    grid-row: auto;
+  }
+
+  .process-text h2 {
+    font-size: 27px;
+  }
+
+  .process-description {
+    font-size: 13px;
+    line-height: 2.2;
+  }
+
+  .process-data {
+    gap: 25px;
+  }
+
+  .process-data strong {
+    font-size: 18px;
+  }
+
+  /* 骨抜き */
+
+  .honenuki {
+    padding-top: 80px;
+    padding-bottom: 80px;
+  }
+
+  .honenuki-inner {
+    width: 100%;
+  }
+
+  .honenuki .process-description {
+    line-height: 2.2;
+  }
+
+  /* 削り・カビ付け */
+
+  .scroll-process {
+    height: 230vh;
+    min-height: 190vh;
+    padding: 0 25px;
+  }
+
+  .scroll-process-inner {
+    min-height: 100vh;
+    grid-template-columns: 1fr;
+    grid-template-rows: 45vh 1fr;
+    gap: 10px;
+    align-content: center;
+  }
+
+  .scroll-visual {
+    height: 43vh;
+  }
+
+  .scroll-process-text {
+    min-height: 300px;
+    justify-content: flex-start;
+  }
+
+  .process-heading {
+    margin-bottom: 20px;
+  }
+
+  .process-heading .section-number {
+    margin-bottom: 15px;
+  }
+
+  .scroll-process-text h2 {
+    font-size: 27px;
+  }
+
+  .stage-text {
+    top: 135px;
+  }
+
+  .stage-text h3 {
+    font-size: 19px;
+  }
+
+  .stage-text > p:last-of-type {
+    font-size: 13px;
+    line-height: 2.1;
+  }
+
+  .animation-guide {
+    bottom: 0;
+  }
+
+  .ending-text h2 {
+    font-size: 26px;
+  }
+}
+
+
+/* 動きを減らす設定 */
+
+@media (prefers-reduced-motion: reduce) {
+  .reveal {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+
+  .stage-text {
+    transition: none;
+  }
+
+  html {
+    scroll-behavior: auto;
+  }
+}
+/* =========================
+   籠立て・煮熟：スクロール連動
+========================= */
+
+.scroll-animation-process {
+  height: 450vh;
+  min-height: 200vh;
+  padding: 0 60px;
+  display: block;
+}
+
+.scroll-animation-process .process-inner {
+  position: sticky;
+  top: 0;
+  min-height: 100vh;
+  max-width: 1400px;
+  grid-template-columns: 0.5fr 1.5fr;
+  gap: 40px;
+}
+
+.scroll-animation-process .process-animation {
+  width: 100%;
+  height: min(80vh, 900px);
+}
+
+
+/* ENDING：かつお節のイラスト背景 */
+
+.ending {
+  position: relative;
+  overflow: hidden;
+}
+
+.ending::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+
+  background-image: url("./img/katsuobushi.png");
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: min(80vw, 650px) auto;
+
+  opacity: 0.35;
+  mix-blend-mode: multiply;
+  pointer-events: none;
+}
+
+.ending-inner {
+  position: relative;
+  z-index: 1;
 }
