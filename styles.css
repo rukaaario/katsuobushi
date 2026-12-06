@@ -622,6 +622,12 @@ body {
   overflow: hidden;
 }
 
+.ending {
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+}
+
 .ending::before {
   content: "";
   position: absolute;
@@ -629,12 +635,14 @@ body {
 
   background-image: url("./img/katsuobushi.png");
   background-repeat: no-repeat;
-  background-position: center;
+  background-position: center 40%;
   background-size: min(80vw, 650px) auto;
 
   opacity: 0.35;
   mix-blend-mode: multiply;
+
   pointer-events: none;
+  z-index: -1;
 }
 
 .ending-inner {
